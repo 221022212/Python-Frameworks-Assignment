@@ -1,0 +1,6 @@
+metadata.csv
+cleaned_metadata.csv
+*.pkl
+*.zip
+*.tar.gz
+plots/
